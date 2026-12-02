@@ -59,7 +59,7 @@ def toss():
 
     coin_fell = random.choice(options)
     print("Player's call : ", player)
-    print("Coin fell : ", coin_fell)
+    print("Coin fell     : ", coin_fell)
 
     if player == coin_fell:
         print("Player won the toss !! ")
