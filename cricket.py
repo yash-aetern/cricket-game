@@ -3,7 +3,7 @@
 import random
 import time
 
-sleep_time = 0
+sleep_time = 1
 
 
 # DECIDING VENUE FOR THE MATCH
